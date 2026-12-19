@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7faf6">
+  <meta name="description" content="Test your French skills this Christmas with an 8-question festive quiz.">
+  <title>French Christmas Challenge</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="snow snow-one" aria-hidden="true">✦</div>
+  <div class="snow snow-two" aria-hidden="true">❄</div>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" id="homeBrand" aria-label="French Christmas Challenge home">
+        <span class="brand-mark" aria-hidden="true">🎄</span>
+        <span>My first French<br><strong>Challenge</strong></span>
+      </a>
+      <div class="top-tag"><span aria-hidden="true">✨</span> Holiday edition</div>
+    </header>
+
+    <section class="screen welcome-screen" id="welcomeScreen" aria-labelledby="welcomeTitle">
+      <div class="hero-art" aria-hidden="true">
+        <span class="hero-star star-a">✦</span><span class="hero-star star-b">✧</span>
+        <span class="hero-gift gift-a">🎁</span><span class="hero-gift gift-b">🎁</span>
+        <div class="hero-tree">🎄</div>
+        <span class="hero-snow snow-a">❄</span><span class="hero-snow snow-b">❄</span>
+      </div>
+      <p class="eyebrow">A little festive learning</p>
+      <h1 id="welcomeTitle">My first French <span>Challenge</span></h1>
+      <p class="welcome-copy">Test your French skills this Christmas!</p>
+      <div class="quiz-facts">
+        <span><span aria-hidden="true">❄</span> 8 questions</span>
+      </div>
+      <button class="primary-button start-button" id="startButton">Start the quiz <span aria-hidden="true">→</span></button>
+      <p class="tiny-note">Ready, set, Noël!</p>
+    </section>
+
+    <section class="screen quiz-screen" id="quizScreen" hidden aria-labelledby="questionText">
+      <div class="quiz-meta">
+        <button class="icon-button" id="quitButton" aria-label="Back to home" title="Back to home">×</button>
+        <div class="progress-copy" id="progressCopy">QUESTION 1 / 8</div>
+        <div class="score-pill" aria-label="Current score"><span aria-hidden="true">⭐</span> <span id="liveScore">0</span></div>
+      </div>
+      <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" id="progressTrack">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="question-heading">
+        <div class="question-kicker">A festive brain workout</div>
+        <h2 id="questionText"></h2>
+      </div>
+      <div class="answer-list" id="answerList" role="group" aria-label="Answer choices"></div>
+      <div class="feedback-panel" id="feedbackPanel" aria-live="polite" hidden>
+        <div class="feedback-icon" id="feedbackIcon" aria-hidden="true">✓</div>
+        <div class="feedback-text">
+          <strong id="feedbackTitle"></strong>
+          <p id="feedbackMessage"></p>
+        </div>
+      </div>
+      <button class="primary-button continue-button" id="continueButton" disabled>Continue <span aria-hidden="true">→</span></button>
+      <p class="question-footnote">Trust your instincts. You've got this! <span aria-hidden="true">❄</span></p>
+    </section>
+
+    <section class="screen result-screen" id="resultScreen" hidden aria-labelledby="resultTitle">
+      <div class="result-confetti" aria-hidden="true">✦　❄　✧　✦　❄</div>
+      <div class="result-medal" aria-hidden="true">🏆</div>
+      <p class="eyebrow">Quiz complete</p>
+      <h2 id="resultTitle">Your festive result</h2>
+      <div class="score-circle" aria-label="Final score">
+        <span class="score-number" id="finalPercent">0%</span>
+        <span class="score-caption">YOUR SCORE</span>
+      </div>
+      <p class="result-count" id="resultCount">0 correct answers out of 8</p>
+      <p class="result-message" id="resultMessage"></p>
+      <div class="result-actions">
+        <button class="primary-button" id="playAgainButton">Play again <span aria-hidden="true">↻</span></button>
+        <button class="secondary-button" id="backHomeButton">Back to home</button>
+      </div>
+      <p class="tiny-note">Merry Christmas & happy learning! 🎄</p>
+    </section>
+
+    <footer class="app-footer"><span>MADE WITH <span aria-label="love">♥</span> & A LITTLE CHRISTMAS MAGIC</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
