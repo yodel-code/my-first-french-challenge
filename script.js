@@ -4,7 +4,7 @@
 const questions = [
   {
     question: "What is the capital of France?",
-    answers: ["Guyancourt", "Aubevoie", "Paris"],
+    answers: ["Guyancourt", "Aubevoye", "Paris"],
     correct: 2
   },
   {
